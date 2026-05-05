@@ -1,0 +1,6 @@
+{
+  "Name": "Reddit-Automation",
+  "ProjectType": "Process",
+  "Description": "Blank Process",
+  "MainFile": "ProfileSync_Dispatcher.xaml"
+}

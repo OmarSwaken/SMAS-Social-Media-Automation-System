@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="v3s_n9EoQ0CIMa7XYz39MQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="reddit.com/user/Grand_Win_9630/submit" DesignTimeRectangle="1285, 794, 76, 60" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl id='submit-post-button' tag='R-POST-FORM-SUBMIT-BUTTON' /&gt;&lt;webctrl id='inner-post-submit-button' shadowhostid='submit-post-button' tag='BUTTON' /&gt;" Guid="ba4a1ace-4190-4329-b58b-8062805fd52b" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Submit to u/Grand_Win_9630' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="3ecb3632c5b5b4ea18368555aea9825b.jpg" xmlns="">0Mk3HVoyVnUO94G_aSna6yA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>
